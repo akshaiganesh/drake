@@ -21,7 +21,7 @@ export default function CompanyGuide() {
       takeaway: 'Learn by building, not just by reading.',
       tools: ['Python', 'APIs', 'Linux', 'AI Agents', 'Automation'],
       content: [
-        "I'm currently a 17-year-old 12th-grade student, but a lot of my learning happens outside the classroom.",
+        "I'm a freelance web developer, and a lot of my learning happens outside the classroom.",
         "I usually don't learn something just because I want to memorize it. I learn because I want to BUILD something.",
         "I'll get an idea, start researching it, try to build it, break something, spend way too long figuring out why it broke, fix it, and somehow end up understanding something I didn't know before.",
         "My usual loop is:",

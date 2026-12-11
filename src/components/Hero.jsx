@@ -39,15 +39,15 @@ export default function Hero() {
           {/* Status Badge */}
           <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-[#FBFBF8]/95 border border-[#202020]/15 text-[#202020] text-xs font-departure tracking-[0.13px] mb-6 shadow-xs">
             <span className="w-2 h-2 rounded-full bg-emerald-500 animate-pulse" />
-            <span>17 y/o Student • 12th Grade Builder</span>
+            <span>Freelance Web Developer</span>
           </div>
 
           <h1 className="m-0 font-neoris font-normal text-[36px] sm:text-[48px] lg:text-[58px] leading-[108%] tracking-tight text-[#202020] text-left drop-shadow-xs">
-            I’m 17. I <span className="font-semibold underline decoration-2 decoration-[#202020]/30 underline-offset-4">build things, break them, fix them</span>, and learn as I go.
+            I <span className="font-semibold underline decoration-2 decoration-[#202020]/30 underline-offset-4">build things, break them, fix them</span>, and learn as I go.
           </h1>
 
           <p className="mt-5 max-w-[580px] text-left text-[16px] md:text-[17px] font-neoris font-[460] leading-[140%] tracking-[0.15px] text-[#202020]/90">
-            12th-grade student obsessed with AI/ML, coding agents, n8n automation, local LLMs, and Python services. Currently driving Hermes, jumping quotas, and figuring out what happens under the hood.
+            Freelance web developer obsessed with AI/ML, coding agents, n8n automation, local LLMs, and Python services. Currently driving Hermes, jumping quotas, and figuring out what happens under the hood.
           </p>
 
           <div className="mt-8 flex flex-wrap items-center gap-3">

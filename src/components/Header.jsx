@@ -23,7 +23,7 @@ export default function Header() {
             Akshai<span className="text-emerald-500">.</span>
           </span>
           <span className="text-xs font-mono text-[#202020]/60 border-l border-[#202020]/20 pl-3 hidden sm:inline">
-            17y/o Student Builder
+            Freelance Web Developer
           </span>
         </a>
 

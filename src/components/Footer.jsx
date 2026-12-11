@@ -131,7 +131,7 @@ export default function Footer() {
 
         {/* Bottom Copyright */}
         <div className="w-full flex flex-col md:flex-row items-center justify-between border-t border-[#202020]/10 pt-8 text-xs text-[#202020]/40 font-mono gap-3">
-          <p>© 2026 Personal Portfolio. 17-Year-Old Student & Builder.</p>
+          <p>© 2026 Personal Portfolio. Freelance Web Developer.</p>
           <p className="flex items-center gap-1">
             Built with <Heart className="w-3.5 h-3.5 text-[#202020] fill-[#202020]" /> React & Vite
           </p>
